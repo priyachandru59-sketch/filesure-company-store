@@ -1,0 +1,148 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+.header {
+    background: #10243e;
+    color: white;
+    padding: 30px 7%;
+}
+
+.header h1 {
+    font-size: 30px;
+    letter-spacing: 1px;
+}
+
+.header p {
+    color: #cbd5e1;
+    margin-top: 5px;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 35px auto;
+}
+
+section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+}
+
+section h2 {
+    color: #10243e;
+    font-size: 21px;
+    margin-bottom: 18px;
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 12px;
+}
+
+#company-details,
+#financial-summary,
+#timeline-content,
+#alerts-content {
+    font-size: 15px;
+}
+
+#financial-chart {
+    max-height: 350px;
+    margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+    .header {
+        padding: 22px 5%;
+    }
+
+    .header h1 {
+        font-size: 24px;
+    }
+
+    .container {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+    section {
+        padding: 17px;
+        margin-bottom: 16px;
+    }
+
+    section h2 {
+        font-size: 19px;
+    }
+}
+
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+.summary-card {
+    background: #f1f5f9;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.summary-card p {
+    font-size: 21px;
+    font-weight: bold;
+    color: #2563eb;
+    margin-top: 8px;
+}
+
+.timeline-item {
+    border-left: 3px solid #2563eb;
+    padding: 12px 18px;
+    margin: 12px 0;
+    background: #f8fafc;
+}
+
+.alert-item {
+    background: #fff7ed;
+    border-left: 4px solid #ea580c;
+    padding: 14px;
+    margin: 12px 0;
+    border-radius: 5px;
+}
+
+#financial-chart {
+    height: 350px;
+}
+
+@media (max-width: 600px) {
+    .summary-grid {
+        grid-template-columns: 1fr;
+    }
+}
+#financial-insight {
+    background: #eff6ff;
+    padding: 20px;
+    margin-top: 20px;
+    border-left: 4px solid #2563eb;
+    border-radius: 8px;
+}
+
+#financial-insight h3 {
+    color: #10243e;
+    margin-bottom: 12px;
+}
+
+#financial-insight p {
+    margin-bottom: 10px;
+    line-height: 1.7;
+}
