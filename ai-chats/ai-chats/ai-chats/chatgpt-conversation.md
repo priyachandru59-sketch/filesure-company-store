@@ -8,3 +8,4 @@ https://chatgpt.com/share/6b329a2f-3e30-83ee-a948-7387f7df2fa9
 
 ## Purpose
 This conversation documents AI assistance during the development of the FileSure project, including coding, debugging, financial analysis, and deployment.
+commit message: Fix AI chat folder structure
